@@ -1,0 +1,15 @@
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\bin\Debug\ai_practice.exe.config
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\bin\Debug\ai_practice.exe
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\bin\Debug\ai_practice.pdb
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\bin\Debug\Interop.WMPLib.dll
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\obj\Debug\ai_practice.csproj.AssemblyReference.cache
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\obj\Debug\Interop.WMPLib.dll
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\obj\Debug\ai_practice.csproj.ResolveComReference.cache
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\obj\Debug\ai_practice.Form1.resources
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\obj\Debug\ai_practice.Properties.Resources.resources
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\obj\Debug\ai_practice.csproj.GenerateResource.cache
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\obj\Debug\ai_practice.csproj.CoreCompileInputs.cache
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\obj\Debug\ai_practice.exe
+C:\Users\Dylan\source\repos\ai_practice\ai_practice\obj\Debug\ai_practice.pdb
