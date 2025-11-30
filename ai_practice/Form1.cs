@@ -3,7 +3,9 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Drawing;
+using System.IO;
 using System.Linq;
+using System.Reflection;
 using System.Runtime.Remoting.Metadata.W3cXsd2001;
 using System.Speech.Recognition;
 using System.Speech.Synthesis;
@@ -137,7 +139,22 @@ namespace ai_practice
 
         private void Form1_Load(object sender, EventArgs e)
         {
-            axWindowsMediaPlayer1.URL = "C:\\Users\\Dylan\\Downloads\\vidtest.mp4";
+            // 1. Define the path where the video will be temporarily saved
+            string appStartupPath = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
+            string mp4Path = Path.Combine(appStartupPath, "vidtest.mp4"); // Use your desired temporary filename
+
+            // 2. Check if the file already exists on disk, otherwise extract it
+            if (!File.Exists(mp4Path))
+            {
+                // Access the embedded resource as a byte array
+                // Replace 'YourProjectNamespace' and 'MyVideo' with your actual namespace and resource name
+                byte[] videoBytes = ai_practice.Properties.Resources.vidtest;
+
+                // Write the bytes to a physical file
+                File.WriteAllBytes(mp4Path, videoBytes);
+            }
+
+            axWindowsMediaPlayer1.URL = mp4Path;
             CenterPlayer(); //(NEW)
             axWindowsMediaPlayer1.uiMode = "none";
             timer4.Start();
